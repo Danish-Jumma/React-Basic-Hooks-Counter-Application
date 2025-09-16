@@ -1,0 +1,23 @@
+body{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h1{
+    color: indianred;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+button{
+    padding: 10px 25px;
+    background-color: transparent;
+    border: 1px solid indianred;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    margin-left: 10px;
+}
